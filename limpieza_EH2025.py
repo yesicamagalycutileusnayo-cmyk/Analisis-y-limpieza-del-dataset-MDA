@@ -3,7 +3,7 @@ Uso: python limpieza_EH2025.py   (con el CSV original en la misma carpeta)
 """
 import pandas as pd
 
-ENTRADA = "EH2025_limpio_personas.csv"
+ENTRADA = "EH2025_Empleo_Migracion.csv"
 SALIDA = "EH2025_personas_final.csv"
 
 # low_memory=False: infiere el tipo de cada columna leyendo todo el archivo
