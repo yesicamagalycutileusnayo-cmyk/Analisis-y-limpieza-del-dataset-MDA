@@ -1,4 +1,4 @@
-# An-lisis-y-limpieza-del-dataset-MDA
+
 # Análisis y Modelo Predictivo: Empleo y Migración
 
 Repositorio del código desarrollado para el Proyecto Final de la materia de **Minería de Datos**. Contiene los scripts y notebooks correspondientes al diagnóstico inicial, limpieza de datos, análisis exploratorio (EDA) y entrenamiento del modelo predictivo sobre empleo y migración.
